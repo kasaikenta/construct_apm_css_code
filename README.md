@@ -3,6 +3,8 @@
 This program searches for affine maps f_i(x)=a_i x + b_i (mod P) and
 g_j(x)=c_j x + d_j (mod P) that satisfy commutation, noncommutation, and
 optional cycle/psi constraints for the APM construction.
+It is an implementation of the code construction method described in
+https://arxiv.org/abs/2601.08824.
 
 ## Clone
 
